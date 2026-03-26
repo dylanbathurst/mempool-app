@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "jsEngine": "hermes",
+    "name": "mempool-app",
+    "slug": "mempool-app",
+    "version": "1.0.14",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "mempool",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#C0C0C0"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "buildNumber": "3",
+      "supportsTablet": false,
+      "bundleIdentifier": "com.mempoolapp",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "versionCode": 9,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.mempoolapp"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications"
+      ],
+      "expo-secure-store",
+      "expo-build-properties",
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "64e73d3d-40a9-4302-aadb-12e39f7e188e"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/64e73d3d-40a9-4302-aadb-12e39f7e188e"
+    }
+  }
+}

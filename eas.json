@@ -1,0 +1,40 @@
+{
+  "cli": {
+    "version": ">= 7.3.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "nostr": {
+      "android": {
+        "buildType": "apk",
+        "gradleCommand": ":app:assembleRelease"
+      },
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "autoIncrement": true,
+      "channel": "production"
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "dylanbathurst@gmail.com",
+        "ascAppId": "6479184653",
+        "appleTeamId": "WN7MDQR96X"
+      },
+      "android": {
+        "releaseStatus": "completed",
+        "track": "internal"
+      }
+    }
+  }
+}
